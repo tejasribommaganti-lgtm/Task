@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Memory Game</h1>
+            <div class="stats">
+                <div class="moves">
+                    <span id="moves">0</span> Moves
+                </div>
+                <div class="timer">
+                    <span id="time">00:00</span>
+                </div>
+                <button id="restart" class="btn">
+                    <i class="fas fa-redo"></i> Restart
+                </button>
+            </div>
+        </header>
+
+        <div class="game-container" id="game-board">
+            <!-- Cards will be generated here -->
+        </div>
+
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Congratulations!</h2>
+                <p>You won in <span id="final-moves"></span> moves and <span id="final-time"></span>.</p>
+                <button id="play-again" class="btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

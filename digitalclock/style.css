@@ -1,0 +1,99 @@
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #333;
+    --clock-bg: #ffffff;
+    --clock-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --btn-bg: #e0e0e0;
+    --btn-text: #333;
+    --btn-hover: #d0d0d0;
+    --accent-color: #007bff;
+}
+
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --clock-bg: #1e1e1e;
+    --clock-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    --btn-bg: #333;
+    --btn-text: #e0e0e0;
+    --btn-hover: #444;
+    --accent-color: #bb86fc;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.clock-container {
+    text-align: center;
+}
+
+.clock {
+    background-color: var(--clock-bg);
+    padding: 2rem 4rem;
+    border-radius: 20px;
+    box-shadow: var(--clock-shadow);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.colon {
+    color: var(--accent-color);
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.ampm {
+    font-size: 1.5rem;
+    margin-left: 1rem;
+    font-weight: 600;
+    color: var(--accent-color);
+    align-self: flex-end;
+    margin-bottom: 1rem;
+}
+
+.controls {
+    margin-top: 2rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btn {
+    background-color: var(--btn-bg);
+    color: var(--btn-text);
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    outline: none;
+}
+
+.btn:hover {
+    background-color: var(--btn-hover);
+}
+
+.btn:active {
+    transform: scale(0.98);
+}
